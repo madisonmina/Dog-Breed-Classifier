@@ -10,18 +10,18 @@ We load a dog-breed image dataset using kagglehub, which allows us to download l
 #### Approach
 1. Data Import & Visualization
 
-- Loaded the dataset through kagglehub
+  - Loaded the dataset through kagglehub
 
-- Displayed sample images to confirm data quality and labeling
+  - Displayed sample images to confirm data quality and labeling
 
 2. Optimized CNN Model
 
-- The heart of the project is a Convolutional Neural Network (CNN) designed to classify images into dog breeds.
+  - The heart of the project is a Convolutional Neural Network (CNN) designed to classify images into dog breeds.
 Key steps include:
 
-- Building a custom CNN architecture
+  - Building a custom CNN architecture
 
-- Training and validating the model
+  - Training and validating the model
 
 - Experimenting with hyperparameters
 
