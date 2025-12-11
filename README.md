@@ -8,17 +8,14 @@ This project builds a machine learning model to classify dog breeds using image 
 We load a dog-breed image dataset using kagglehub, which allows us to download large datasets without storing the entire dataset on the device. After loading, we preview example images to understand the distribution and diversity of the dataset.
 
 #### Approach
-1. Data Import & Visualization
+Data Import & Visualization
+- Loaded the dataset through kagglehub
 
-  - Loaded the dataset through kagglehub
+- Displayed sample images to confirm data quality and labeling
 
-  - Displayed sample images to confirm data quality and labeling
-
-2. Optimized CNN Model
-
-  - The heart of the project is a Convolutional Neural Network (CNN) designed to classify images into dog breeds.
+Optimized CNN Model
+- The heart of the project is a Convolutional Neural Network (CNN) designed to classify images into dog breeds.
 Key steps include:
-
   - Building a custom CNN architecture
 
   - Training and validating the model
